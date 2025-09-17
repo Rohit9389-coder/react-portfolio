@@ -1,11 +1,38 @@
-import React from 'react'
-
-const App = () => {
-  return (
-    <div className='text-6xl text-red-700'>
-      i am a rohit 
-    </div>
-  )
-}
-
-export default App
+ 
+ import './App.css'
+ import About from './components/About/About'
+ import CERTIFICATE from './components/Certificate/CERTIFICATE.JSX'
+ import Contect from './components/Contact/Contact'
+ import Education from './components/Education/Education'
+ import Experiance from './components/Experiance/Experiance'
+ import Footer from './components/Footer/Footer'
+ import Navbar from './components/Navbar/Navbar'
+ import Skills from './components/Skills/Skills'
+ import Work from './components/Work/Work'
+ 
+ function App() {
+ 
+ 
+   return (
+     <>
+       <div className='bg-[#050414]'>
+         <div className='absolute inset-0 bg-[linear-gradient(to_right4f4f4f2e_1px,tranparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,tranparent)],bg-[size:14px_24px][mask-image:radial-gradient(ellipse_60%_50%_al_50%_0%,#000_70%)]'> </div>
+         <div className='reletive pt-20'>
+           <Navbar />
+           <About />
+           <Skills />
+           <Experiance/>
+           <Work/>
+           <Education />
+          <CERTIFICATE/>
+           <Contect />
+           <Footer/>
+ 
+         </div>
+       </div>
+     </>
+   )
+ }
+ 
+ export default App
+ 
